@@ -6,4 +6,3 @@
 2. [如何添加新的器件](./如何添加新的器件)
 
 Windows 用户请参阅[Zadig安装驱动](./Zadig安装驱动)
-http://www.baidu.com
